@@ -4,4 +4,5 @@ while True:
         print("Access granted")
         break
     else:
-        print("Access denied")
+        continue
+
